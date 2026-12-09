@@ -38,8 +38,10 @@ shasum -a 256 ~/Downloads/ColorPickerPlus-ARM64-macOS26.zip
 
 Compare with the SHA-256 above.
 
-## Original creator and license
+## Credits and license
 
-Color Picker Plus was written by **Viktor Strate**: https://github.com/viktorstrate/color-picker-plus
+**Original developer:** **[Viktor Strate](https://github.com/viktorstrate)** — creator and original author of [Color Picker Plus](https://github.com/viktorstrate/color-picker-plus).
 
-This is a community build, not an official release from the original developer. Source code and history are preserved in the fork, licensed under the original GNU GPL v3. No source-code modifications are claimed. Redistribution is subject to the GPL-3.0 license.
+**Apple Silicon edition:** **[Von Bixby Romo (@vonbix)](https://github.com/vonbix)** — built the native ARM64 bundle from the original Xcode project, tested it on Apple M1/macOS Tahoe 26 with Photoshop 2024 (25.4), packaged the ZIP, and published the community build and documentation.
+
+No changes to the original Swift implementation are claimed. This is an independent community release, not an official release from the original developer. Source code and history are preserved in this fork under the original GNU GPL v3; redistribution is subject to the GPL-3.0 license.
