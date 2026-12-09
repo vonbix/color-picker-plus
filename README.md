@@ -72,8 +72,10 @@ The upstream project supports multiple color picker modes and copying colors in 
 
 ## Credits and license
 
-Color Picker Plus was originally developed by **[Viktor Strate](https://github.com/viktorstrate)**. Please visit the [original repository](https://github.com/viktorstrate/color-picker-plus) for upstream source and releases.
+**Original developer:** **[Viktor Strate](https://github.com/viktorstrate)** — creator and original author of Color Picker Plus. See the [original project](https://github.com/viktorstrate/color-picker-plus) for upstream source and releases.
 
-This fork retains the original [GPL-3.0 license](LICENSE). Any redistributed modified binaries must comply with the GPL, including providing corresponding source and preserving required notices.
+**Apple Silicon edition:** **[Von Bixby Romo (@vonbix)](https://github.com/vonbix)** — compiled the original project as a native ARM64 extension, verified it on an Apple M1 Mac with macOS Tahoe 26 and Photoshop 2024 (25.4), packaged the working build for download, and published this community release and installation documentation.
 
-**Fork contribution so far:** compatibility testing and documentation of the build/install workflow; no claim of changes to the original Swift implementation.
+The original Swift implementation is unchanged; this contribution is an Apple Silicon build, compatibility test, packaging, and documentation, **not** authorship of the original application.
+
+This fork retains the original [GPL-3.0 license](LICENSE). Redistribution of binaries must comply with the GPL, including providing corresponding source and preserving required notices.
