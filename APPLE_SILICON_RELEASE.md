@@ -1,10 +1,10 @@
-# Apple Silicon ARM64 — release notes (draft)
+# Apple Silicon ARM64 — release notes
 
-**Proposed release tag:** `v1.3.1-arm64.1` (community build label; not the upstream bundle version)
+**Published pre-release:** [`v1.3.1-arm64.1`](https://github.com/vonbix/color-picker-plus/releases/tag/v1.3.1-arm64.1) (community build label; not the upstream bundle version)
 
 ## Download asset
 
-`ColorPickerPlus-ARM64-macOS26.zip` — a macOS `.colorPicker` bundle compiled for native ARM64. **The asset must be uploaded to the GitHub release before announcing the release as available.**
+**[Download ColorPickerPlus-ARM64-macOS26.zip](https://github.com/vonbix/color-picker-plus/releases/download/v1.3.1-arm64.1/ColorPickerPlus-ARM64-macOS26.zip)** — a macOS `.colorPicker` bundle compiled for native ARM64.
 
 SHA-256:
 ```
