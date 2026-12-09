@@ -17,7 +17,11 @@
 - Build tool: Xcode installed on macOS 26
 - Result: the `.colorPicker` extension built successfully as **arm64**, appeared in the Apple Colors panel, and worked in Photoshop.
 
-This is one successful local test, **not** a guarantee that the extension works on every Apple Silicon Mac, macOS version, or host application. The older upstream v1.3.1 DMG contained an Intel-only `x86_64` bundle. This fork currently does **not** provide a new downloadable ARM64 build.
+This is one successful local test, **not** a guarantee that the extension works on every Apple Silicon Mac, macOS version, or host application. The older upstream v1.3.1 DMG contained an Intel-only `x86_64` bundle. The ARM64 archive has been verified and release instructions plus its SHA-256 are documented in [APPLE_SILICON_RELEASE.md](APPLE_SILICON_RELEASE.md). **The ZIP has not yet been uploaded to GitHub Releases.**
+
+## ARM64 download and packaging
+
+The locally tested community ZIP is named `ColorPickerPlus-ARM64-macOS26.zip`. See [release notes and installation instructions](APPLE_SILICON_RELEASE.md), including the SHA-256 checksum. The GitHub release asset is pending upload; do not mistake the older upstream DMG for an ARM64 release.
 
 ## Build from source on an Apple Silicon Mac
 
