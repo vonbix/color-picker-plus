@@ -1,0 +1,32 @@
+{
+  "id": "com.vonbix.colorpickerplus.livefill",
+  "name": "Color Picker Plus - Live Fill Experiment",
+  "version": "0.1.0",
+  "main": "index.html",
+  "manifestVersion": 5,
+  "host": {
+    "app": "PS",
+    "minVersion": "25.0.0"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "liveFill",
+      "label": {
+        "default": "Live Shape Fill (Experimental)"
+      },
+      "minimumSize": {
+        "width": 240,
+        "height": 240
+      },
+      "preferredDockedSize": {
+        "width": 300,
+        "height": 360
+      },
+      "preferredFloatingSize": {
+        "width": 320,
+        "height": 390
+      }
+    }
+  ]
+}
