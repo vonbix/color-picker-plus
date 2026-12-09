@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><style>
+body { font-family: sans-serif; padding: 14px; color: var(--uxp-host-text-color); }
+label { display:block; margin: 12px 0; }
+input[type="range"] { display:block; width:100%; margin-top:5px; }
+#swatch { height:42px; border:1px solid #888; border-radius:6px; margin:14px 0; background:#777; }
+#status { font-size:12px; line-height:1.5; }
+small { color:#aaa; }
+</style></head>
+<body>
+<h3>Live Shape Fill <small>experimental</small></h3>
+<p>Select one vector shape (solid-color fill) layer in Photoshop. Move sliders to apply color directly to that layer.</p>
+<div id="swatch"></div>
+<label>Red <output id="rv">119</output><input id="r" type="range" min="0" max="255" value="119"></label>
+<label>Green <output id="gv">119</output><input id="g" type="range" min="0" max="255" value="119"></label>
+<label>Blue <output id="bv">119</output><input id="b" type="range" min="0" max="255" value="119"></label>
+<p id="status" role="status">Select a shape, then move a slider.</p>
+<p><small>Changes are committed as you move sliders. Use Photoshop Undo to revert. This panel does not intercept the Apple Colors dialog or recolor Layer Styles.</small></p>
+<script src="main.js"></script>
+</body></html>
